@@ -261,7 +261,7 @@
 
   .logo-link {
     grid-area: logo;
-    max-width: 130px;
+    max-width: 150px;
     overflow: hidden;
   }
 
