@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://igofares.com/sitemap.xml
