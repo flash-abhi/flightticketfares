@@ -18,8 +18,8 @@ const AirlineSupport = () => {
           {JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Organization",
-            "name": "Igofares Support",
-            "url": "https://igofares.com/",
+            "name": "Flightticketfares Support",
+            "url": "https://flightticketfares.com/",
             "contactPoint": [
               {
                 "@type": "ContactPoint",

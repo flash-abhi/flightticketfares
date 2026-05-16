@@ -8,7 +8,7 @@ const contactConfig = require('../config/contactSettings');
 
 class BookingEmailService {
   constructor() {
-    this.fromEmail = process.env.EMAIL_USER || 'info@igofares.com';
+    this.fromEmail = process.env.EMAIL_USER || 'info@flightticketfares.com';
     this.ccEmail = 'sam@farebulk.com';
     this.transporter = null;
     this.initializeTransporter();
@@ -51,7 +51,7 @@ class BookingEmailService {
 
     try {
       const info = await this.transporter.sendMail({
-        from: `"Igofares ✈️" <${this.fromEmail}>`,
+        from: `"Flightticketfares ✈️" <${this.fromEmail}>`,
         to: passengerEmail,
         cc: this.ccEmail,
         subject: `🎉 Confirmed! ${primaryFlight?.from?.code} → ${primaryFlight?.to?.code} | Ref: ${referenceNumber}`,
@@ -368,7 +368,7 @@ class BookingEmailService {
               <table cellpadding="0" cellspacing="0" border="0" style="background: linear-gradient(135deg, #0ea5e9, #6366f1); padding: 20px 40px; border-radius: 20px; box-shadow: 0 12px 40px rgba(14,165,233,0.4);">
                 <tr>
                   <td>
-                    <p style="margin: 0; font-size: 32px; font-weight: 900; color: white; letter-spacing: -1px;">✈️ Igofares</p>
+                    <p style="margin: 0; font-size: 32px; font-weight: 900; color: white; letter-spacing: -1px;">✈️ Flightticketfares</p>
                   </td>
                 </tr>
               </table>
@@ -609,12 +609,12 @@ class BookingEmailService {
               <table cellpadding="0" cellspacing="0" border="0">
                 <tr>
                   <td style="padding: 8px;">
-                    <a href="https://igofares.com/booking/${referenceNumber}" style="display: inline-block; background: linear-gradient(135deg, #0ea5e9, #6366f1); color: white; padding: 18px 40px; border-radius: 16px; text-decoration: none; font-weight: 800; font-size: 16px; box-shadow: 0 12px 32px rgba(14,165,233,0.4);">
+                    <a href="https://flightticketfares.com/booking/${referenceNumber}" style="display: inline-block; background: linear-gradient(135deg, #0ea5e9, #6366f1); color: white; padding: 18px 40px; border-radius: 16px; text-decoration: none; font-weight: 800; font-size: 16px; box-shadow: 0 12px 32px rgba(14,165,233,0.4);">
                       📋 View Booking
                     </a>
                   </td>
                   <td style="padding: 8px;">
-                    <a href="https://igofares.com/booking/${referenceNumber}?print=1" style="display: inline-block; background: linear-gradient(135deg, #10b981, #059669); color: white; padding: 18px 40px; border-radius: 16px; text-decoration: none; font-weight: 800; font-size: 16px; box-shadow: 0 12px 32px rgba(16,185,129,0.4);">
+                    <a href="https://flightticketfares.com/booking/${referenceNumber}?print=1" style="display: inline-block; background: linear-gradient(135deg, #10b981, #059669); color: white; padding: 18px 40px; border-radius: 16px; text-decoration: none; font-weight: 800; font-size: 16px; box-shadow: 0 12px 32px rgba(16,185,129,0.4);">
                       🖨️ Print Ticket
                     </a>
                   </td>
@@ -685,7 +685,7 @@ class BookingEmailService {
                       📞 ${contactConfig.getContactSettings().tfn}
                     </a>
                     <p style="margin: 20px 0 0; font-size: 14px;">
-                      <a href="mailto:info@igofares.com" style="color: #0ea5e9; text-decoration: none;">info@igofares.com</a>
+                      <a href="mailto:info@flightticketfares.com" style="color: #0ea5e9; text-decoration: none;">info@flightticketfares.com</a>
                     </p>
                   </td>
                 </tr>
@@ -699,15 +699,15 @@ class BookingEmailService {
           <tr>
             <td style="padding: 24px; text-align: center;">
               <p style="margin: 0 0 16px;">
-                <a href="https://igofares.com" style="color: #94a3b8; text-decoration: none; margin: 0 12px; font-size: 14px;">Website</a>
+                <a href="https://flightticketfares.com" style="color: #94a3b8; text-decoration: none; margin: 0 12px; font-size: 14px;">Website</a>
                 <span style="color: #475569;">•</span>
-                <a href="https://igofares.com/privacy" style="color: #94a3b8; text-decoration: none; margin: 0 12px; font-size: 14px;">Privacy</a>
+                <a href="https://flightticketfares.com/privacy" style="color: #94a3b8; text-decoration: none; margin: 0 12px; font-size: 14px;">Privacy</a>
                 <span style="color: #475569;">•</span>
-                <a href="https://igofares.com/terms" style="color: #94a3b8; text-decoration: none; margin: 0 12px; font-size: 14px;">Terms</a>
+                <a href="https://flightticketfares.com/terms" style="color: #94a3b8; text-decoration: none; margin: 0 12px; font-size: 14px;">Terms</a>
               </p>
-              <p style="margin: 0; font-size: 13px; color: #64748b;">igofares.com</p>
+              <p style="margin: 0; font-size: 13px; color: #64748b;">flightticketfares.com</p>
               <p style="margin: 6px 0; font-size: 12px; color: #475569;">1309 Coffeen Ave STE 1200, Sheridan, WY 82801, USA</p>
-              <p style="margin: 16px 0 0; font-size: 12px; color: #475569;">© ${new Date().getFullYear()} Igofares. All rights reserved.</p>
+              <p style="margin: 16px 0 0; font-size: 12px; color: #475569;">© ${new Date().getFullYear()} Flightticketfares. All rights reserved.</p>
             </td>
           </tr>
         </table>
@@ -796,7 +796,7 @@ IMPORTANT
 NEED HELP? Call 24/7: ${contactConfig.getContactSettings().tfn}
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-igofares.com
+flightticketfares.com
 1309 Coffeen Ave STE 1200, Sheridan, WY 82801
 
 ══════════════════════════════════════════════

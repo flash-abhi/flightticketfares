@@ -9,11 +9,11 @@ const axios = require('axios');
 
 class RealBacklinkService {
   constructor() {
-    this.siteUrl = process.env.SITE_URL || 'https://igofares.com';
-    this.siteName = process.env.SITE_NAME || 'Igofares';
-    this.siteEmail = process.env.SITE_EMAIL || 'info@igofares.com';
+    this.siteUrl = process.env.SITE_URL || 'https://flightticketfares.com';
+    this.siteName = process.env.SITE_NAME || 'Flightticketfares';
+    this.siteEmail = process.env.SITE_EMAIL || 'info@flightticketfares.com';
     this.sitePhone = process.env.SITE_PHONE || '+1-800-555-0199';
-    this.siteDescription = 'Find the best flight deals, cheap airline tickets, hotel bookings, and vacation packages. Save up to 70% on your next trip with Igofares.';
+    this.siteDescription = 'Find the best flight deals, cheap airline tickets, hotel bookings, and vacation packages. Save up to 70% on your next trip with Flightticketfares.';
     
     // Real backlinks tracking
     this.liveBacklinks = [];
@@ -748,7 +748,7 @@ class RealBacklinkService {
         headers: {
           'Authorization': `Bearer ${accessToken}`,
           'Content-Type': 'application/x-www-form-urlencoded',
-          'User-Agent': 'Igofares/1.0'
+          'User-Agent': 'Flightticketfares/1.0'
         }
       });
 
@@ -783,7 +783,7 @@ class RealBacklinkService {
         2. Sign in or create account
         3. Click the "+" button
         4. Add URL: ${this.siteUrl}
-        5. Add title: ${pageData.title || 'Best Flight Deals - Igofares'}
+        5. Add title: ${pageData.title || 'Best Flight Deals - Flightticketfares'}
         6. Select collection: Travel
       `,
       dofollow: true,

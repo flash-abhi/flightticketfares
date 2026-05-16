@@ -7,7 +7,7 @@ function About() {
     <div className="about-page about-aof">
       <section className="about-hero">
         <div className="container">
-          <span className="about-chip">About Igofares</span>
+          <span className="about-chip">About Flightticketfares</span>
           <h1>Your Trusted Flight Booking Partner</h1>
           <p>
             We help travelers discover smart airfare deals with expert support and a seamless booking experience.
@@ -19,7 +19,7 @@ function About() {
         <div className="about-intro-card">
           <h2>Who We Are</h2>
           <p>
-            Igofares is an independent travel booking platform built to make flight planning simple, affordable,
+            Flightticketfares is an independent travel booking platform built to make flight planning simple, affordable,
             and reliable. Our specialists compare route options and fares from major carriers so you can book confidently.
           </p>
           <p>
@@ -95,7 +95,7 @@ function About() {
       <section className="about-cta container">
         <div className="cta-card">
           <h2>Ready to Plan Your Next Trip?</h2>
-          <p>Search flights and compare fares in minutes with Igofares.</p>
+          <p>Search flights and compare fares in minutes with Flightticketfares.</p>
           <a href="/" className="about-cta-btn">Search Flights</a>
         </div>
       </section>

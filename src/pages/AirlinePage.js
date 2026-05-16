@@ -64,7 +64,7 @@ function AirlinePage() {
         ...prev,
         preferredAirline: airlineData.code
       }));
-      document.title = `${airlineData.name} - Flight Deals & Information | Igofares`;
+      document.title = `${airlineData.name} - Flight Deals & Information | Flightticketfares`;
     }
   }, [airlineSlug]);
 

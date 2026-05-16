@@ -12,19 +12,19 @@ const SETTINGS_FILE = path.join(__dirname, '..', 'data', 'siteSettings.json');
 // Default site settings
 const defaults = {
   // Branding
-  siteName: 'Igofares',
+  siteName: 'Flightticketfares',
   tagline: 'Lock Your Fare. Unlock Your Journey.',
   logoUrl: '/logo.svg',
   faviconUrl: '/favicon.ico',
   
   // Contact
   tfn: '+1-888-859-0441',
-  email: 'info@igofares.com',
+  email: 'info@flightticketfares.com',
   workingHours: 'Mon-Sun 24/7',
   
   // Billing / Business Address
   billingAddress: {
-    company: 'Igofares',
+    company: 'Flightticketfares',
     street: '1309 Coffeen Ave STE 1200',
     city: 'Sheridan',
     state: 'WY',
@@ -33,7 +33,7 @@ const defaults = {
   },
   
   // Legal
-  copyrightText: '© 2006-{year} Igofares All rights reserved.',
+  copyrightText: '© 2006-{year} Flightticketfares All rights reserved.',
   
   // Social Links
   socialLinks: {
@@ -52,7 +52,7 @@ const defaults = {
   },
 
   // SEO
-  siteUrl: 'https://igofares.com'
+  siteUrl: 'https://flightticketfares.com'
 };
 
 let siteSettings = { ...defaults };

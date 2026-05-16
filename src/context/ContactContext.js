@@ -5,22 +5,22 @@ const ContactContext = createContext();
 
 export const ContactProvider = ({ children }) => {
   const [siteSettings, setSiteSettings] = useState({
-    siteName: 'Igofares',
+    siteName: 'Flightticketfares',
     tagline: 'Lock Your Fare. Unlock Your Journey.',
     logoUrl: '/logo.svg',
     faviconUrl: '/favicon.ico',
     tfn: '+1-866-699-8687',
-    email: 'info@igofares.com',
+    email: 'info@flightticketfares.com',
     workingHours: 'Mon-Sun 24/7',
     billingAddress: {
-      company: 'Igofares',
+      company: 'Flightticketfares',
       street: '447 Broadway',
       city: 'New York',
       state: 'NY',
       zip: '10013',
       country: 'USA'
     },
-    copyrightText: `© 2006-${new Date().getFullYear()} Igofares. All rights reserved.`,
+    copyrightText: `© 2006-${new Date().getFullYear()} Flightticketfares. All rights reserved.`,
     socialLinks: { facebook: '', twitter: '', instagram: '', linkedin: '' },
     colors: {
       headerBg: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
@@ -28,7 +28,7 @@ export const ContactProvider = ({ children }) => {
       footerBg: 'linear-gradient(135deg, #2d3748 0%, #1a202c 100%)',
       footerText: '#e2e8f0'
     },
-    siteUrl: 'https://igofares.com',
+    siteUrl: 'https://flightticketfares.com',
     address: '447 Broadway, New York, NY 10013 USA'
   });
   const [loading, setLoading] = useState(true);

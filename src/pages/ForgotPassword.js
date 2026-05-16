@@ -104,7 +104,7 @@ function ForgotPassword() {
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="info@igofares.com"
+              placeholder="info@flightticketfares.com"
               required
               disabled={isLoading}
             />

@@ -52,8 +52,8 @@ function Help() {
                 <Mail size={40} />
                 <h3>Email Support</h3>
                 <p>Get help via email</p>
-                <a href="mailto:info@igofares.com" className="method-link">
-                  info@igofares.com
+                <a href="mailto:info@flightticketfares.com" className="method-link">
+                  info@flightticketfares.com
                 </a>
                 <span className="availability">Response within 2-4 hours</span>
               </div>

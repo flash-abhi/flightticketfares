@@ -9,8 +9,8 @@ const contactConfig = require('../config/contactSettings');
 class EmailNotificationService {
   constructor() {
     this.enabled = process.env.EMAIL_NOTIFICATIONS_ENABLED === 'true';
-    this.fromEmail = process.env.EMAIL_FROM || 'security@igofares.com';
-    this.adminEmails = (process.env.ADMIN_EMAILS || 'info@igofares.com').split(',');
+    this.fromEmail = process.env.EMAIL_FROM || 'security@flightticketfares.com';
+    this.adminEmails = (process.env.ADMIN_EMAILS || 'info@flightticketfares.com').split(',');
     this.transporter = null;
     
     if (this.enabled) {
@@ -82,7 +82,7 @@ class EmailNotificationService {
     
     try {
       const info = await this.transporter.sendMail({
-        from: `"Igofares Security" <${this.fromEmail}>`,
+        from: `"Flightticketfares Security" <${this.fromEmail}>`,
         to: this.adminEmails.join(','),
         subject: `🚨 Security Alert: ${subject}`,
         html: htmlContent,
@@ -241,20 +241,20 @@ class EmailNotificationService {
             
             <div style="margin-top: 30px; padding: 15px; background: #fef3c7; border-left: 4px solid #f59e0b; border-radius: 4px;">
               <p style="margin: 0; color: #92400e; font-size: 14px;">
-                <strong>⚠️ Security Reminder:</strong> This is an automated security alert from igofares.com. 
+                <strong>⚠️ Security Reminder:</strong> This is an automated security alert from flightticketfares.com. 
                 Please review the details above and take appropriate action if necessary.
               </p>
             </div>
             
             <div style="margin-top: 30px; text-align: center;">
-              <a href="https://igofares.com/admin/dashboard" style="display: inline-block; padding: 12px 30px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 6px; font-weight: 600;">
+              <a href="https://flightticketfares.com/admin/dashboard" style="display: inline-block; padding: 12px 30px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 6px; font-weight: 600;">
                 View Security Dashboard
               </a>
             </div>
           </div>
           
           <div style="margin-top: 20px; text-align: center; color: #9ca3af; font-size: 12px;">
-                <p>igofares.com Security Team</p>
+                <p>flightticketfares.com Security Team</p>
             <p>${contactConfig.getContactSettings().address}</p>
             <p>Phone: ${contactConfig.getContactSettings().tfn}</p>
           </div>
@@ -285,10 +285,10 @@ DETAILS:
 ${detailsText}
 
 ---
-This is an automated security alert from igofares.com.
+This is an automated security alert from flightticketfares.com.
 Please review the details above and take appropriate action if necessary.
 
-igofares.com Security Team
+flightticketfares.com Security Team
 ${contactConfig.getContactSettings().address}
 Phone: ${contactConfig.getContactSettings().tfn}
     `.trim();

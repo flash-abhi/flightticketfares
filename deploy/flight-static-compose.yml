@@ -8,8 +8,8 @@ services:
       - /var/www/flight/build:/usr/share/nginx/html:ro
       - /var/www/flight/deploy/flight-static.conf:/etc/nginx/conf.d/default.conf:ro
     environment:
-      - VIRTUAL_HOST=igofares.com
-      - LETSENCRYPT_HOST=igofares.com
+      - VIRTUAL_HOST=flightticketfares.com
+      - LETSENCRYPT_HOST=flightticketfares.com
       - VIRTUAL_PORT=80
     restart: unless-stopped
     labels:

@@ -75,32 +75,32 @@ function AppContent() {
   return (
     <div className="App">
       <Helmet>
-        <title>Igofares | Cheap Flights, Hotels & Travel Deals</title>
+        <title>Flightticketfares | Cheap Flights, Hotels & Travel Deals</title>
         <meta
           name="description"
-          content="Book affordable flights, hotels, and vacation packages with Igofares. Compare travel deals and get 24/7 booking support for your next trip."
+          content="Book affordable flights, hotels, and vacation packages with Flightticketfares. Compare travel deals and get 24/7 booking support for your next trip."
         />
         <meta
           name="robots"
           content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
         />
-        <link rel="canonical" href="https://igofares.com/" />
-        <meta property="og:site_name" content="Igofares" />
-        <meta property="og:title" content="Igofares | Cheap Flights, Hotels & Travel Deals" />
+        <link rel="canonical" href="https://flightticketfares.com/" />
+        <meta property="og:site_name" content="Flightticketfares" />
+        <meta property="og:title" content="Flightticketfares | Cheap Flights, Hotels & Travel Deals" />
         <meta
           property="og:description"
-          content="Book affordable flights, hotels, and vacation packages with Igofares. Compare travel deals and get 24/7 booking support for your next trip."
+          content="Book affordable flights, hotels, and vacation packages with Flightticketfares. Compare travel deals and get 24/7 booking support for your next trip."
         />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://igofares.com/" />
-        <meta property="og:image" content="https://igofares.com/logo.png" />
+        <meta property="og:url" content="https://flightticketfares.com/" />
+        <meta property="og:image" content="https://flightticketfares.com/logo.png" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Igofares | Cheap Flights, Hotels & Travel Deals" />
+        <meta name="twitter:title" content="Flightticketfares | Cheap Flights, Hotels & Travel Deals" />
         <meta
           name="twitter:description"
-          content="Book affordable flights, hotels, and vacation packages with Igofares. Compare travel deals and get 24/7 booking support for your next trip."
+          content="Book affordable flights, hotels, and vacation packages with Flightticketfares. Compare travel deals and get 24/7 booking support for your next trip."
         />
-        <meta name="twitter:image" content="https://igofares.com/logo.png" />
+        <meta name="twitter:image" content="https://flightticketfares.com/logo.png" />
         <link rel="icon" href="/favicon.png" type="image/*" />
       </Helmet>
       <ScrollToTop />

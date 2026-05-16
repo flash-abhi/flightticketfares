@@ -82,7 +82,7 @@ function Blog() {
   return (
     <>
       <Helmet>
-        <title>Travel Blog | Flight Deals, Tips & Destinations | Igofares</title>
+        <title>Travel Blog | Flight Deals, Tips & Destinations | Flightticketfares</title>
         <meta name="description" content="Discover the best travel tips, flight deals, destination guides, and airline reviews. Your ultimate resource for smart travel planning." />
       </Helmet>
 
@@ -166,7 +166,7 @@ function Blog() {
                       <h2>{filteredPosts[0].title}</h2>
                       <p>{filteredPosts[0].excerpt}</p>
                       <div className="post-meta">
-                        <span><User size={14} /> {filteredPosts[0].author || 'Igofares'}</span>
+                        <span><User size={14} /> {filteredPosts[0].author || 'Flightticketfares'}</span>
                         <span><Calendar size={14} /> {formatDate(filteredPosts[0].date || filteredPosts[0].createdAt)}</span>
                         <span><Clock size={14} /> {getReadTime(filteredPosts[0].content)}</span>
                       </div>

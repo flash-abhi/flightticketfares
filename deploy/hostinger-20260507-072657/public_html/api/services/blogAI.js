@@ -112,8 +112,8 @@ class BlogAIService {
 
   generateTitle(topic, destination) {
     const templates = [
-      `${destination} ${topic}: Ultimate Travel Guide 2025 | Igofares`,
-      `Best ${topic} in ${destination} - Book Now & Save | igofares.com`,
+      `${destination} ${topic}: Ultimate Travel Guide 2025 | Flightticketfares`,
+      `Best ${topic} in ${destination} - Book Now & Save | flightticketfares.com`,
       `${destination} Travel Guide: ${topic} + Exclusive Flight Deals`,
       `Discover ${destination}: ${topic} | Cheap Flights Available`,
       `${topic} in ${destination} - Expert Tips & Flight Deals | Call +1-844-480-0252`,
@@ -125,21 +125,21 @@ class BlogAIService {
 
   generateExcerpt(topic, destination) {
     const templates = [
-      `Planning a trip to ${destination}? Discover the best ${topic.toLowerCase()} with igofares.com. Get exclusive flight deals, expert travel tips, and personalized service. Call +1-844-480-0252 for unbeatable prices!`,
-      `Book your ${destination} adventure today! This guide covers ${topic.toLowerCase()}, plus find the cheapest flights on igofares.com. Save up to 40% on vacation packages. Call +1-844-480-0252 now!`,
-      `Looking for ${topic.toLowerCase()} in ${destination}? igofares.com offers expert guides, best flight prices, and 24/7 support. Visit our website or call +1-844-480-0252 to book your dream vacation.`,
-      `${destination} awaits! Explore ${topic.toLowerCase()} with our comprehensive guide. Find the best flight deals at igofares.com or call +1-844-480-0252 for personalized travel planning and exclusive offers.`
+      `Planning a trip to ${destination}? Discover the best ${topic.toLowerCase()} with flightticketfares.com. Get exclusive flight deals, expert travel tips, and personalized service. Call +1-844-480-0252 for unbeatable prices!`,
+      `Book your ${destination} adventure today! This guide covers ${topic.toLowerCase()}, plus find the cheapest flights on flightticketfares.com. Save up to 40% on vacation packages. Call +1-844-480-0252 now!`,
+      `Looking for ${topic.toLowerCase()} in ${destination}? flightticketfares.com offers expert guides, best flight prices, and 24/7 support. Visit our website or call +1-844-480-0252 to book your dream vacation.`,
+      `${destination} awaits! Explore ${topic.toLowerCase()} with our comprehensive guide. Find the best flight deals at flightticketfares.com or call +1-844-480-0252 for personalized travel planning and exclusive offers.`
     ];
     return templates[Math.floor(Math.random() * templates.length)];
   }
 
   generateContent(topic, destination, airlines) {
     const airlineLinks = airlines.map(airline => 
-      `[${airline.name}](https://igofares.com/airlines/${airline.slug})`
+      `[${airline.name}](https://flightticketfares.com/airlines/${airline.slug})`
     ).join(', ');
     
     const airlineSection = airlines.map(airline => 
-      `- **[${airline.name}](https://igofares.com/airlines/${airline.slug})** (${airline.code}) - View routes, prices, and exclusive deals`
+      `- **[${airline.name}](https://flightticketfares.com/airlines/${airline.slug})** (${airline.code}) - View routes, prices, and exclusive deals`
     ).join('\n');
 
     // Generate relevant inline images
@@ -152,7 +152,7 @@ class BlogAIService {
 
 ${destination} is one of the world's most captivating destinations, offering travelers an unforgettable experience. Whether you're interested in ${topic.toLowerCase()}, this guide will help you navigate everything this amazing destination has to offer.
 
-At **igofares.com**, we specialize in finding the best flight deals and travel packages to help you explore ${destination} without breaking the bank. Call us at **+1-844-480-0252** for personalized travel assistance and exclusive offers.
+At **flightticketfares.com**, we specialize in finding the best flight deals and travel packages to help you explore ${destination} without breaking the bank. Call us at **+1-844-480-0252** for personalized travel assistance and exclusive offers.
 
 ## Why Visit ${destination}?
 
@@ -173,7 +173,7 @@ Find the best deals on flights to ${destination} with our partner airlines. We c
 
 ${airlineSection}
 
-Visit our **[Airlines Directory](https://igofares.com/airlines)** to explore all available carriers, compare prices, and book your flights today!
+Visit our **[Airlines Directory](https://flightticketfares.com/airlines)** to explore all available carriers, compare prices, and book your flights today!
 
 ## Best Time to Visit
 
@@ -183,7 +183,7 @@ The ideal time to visit ${destination} depends on what you're looking for:
 - **Shoulder Season**: Great balance of good weather and fewer tourists
 - **Off-Season**: Budget-friendly with unique local experiences
 
-💡 **Pro Tip**: Visit [igofares.com](https://igofares.com) to compare flight prices across different seasons and find the best time to book your ${destination} adventure.
+💡 **Pro Tip**: Visit [flightticketfares.com](https://flightticketfares.com) to compare flight prices across different seasons and find the best time to book your ${destination} adventure.
 
 ## Top Attractions
 
@@ -222,7 +222,7 @@ Choose from a wide range of lodging options:
 - Boutique accommodations
 - Budget-friendly hostels and guesthouses
 
-  🏨 **Book Smart**: Bundle your flight and hotel on **igofares.com** to save up to 40% on your ${destination} vacation package.
+  🏨 **Book Smart**: Bundle your flight and hotel on **flightticketfares.com** to save up to 40% on your ${destination} vacation package.
 
 ### Local Cuisine & Dining
 
@@ -244,7 +244,7 @@ Need help planning your budget? Our travel experts at **+1-844-480-0252** can cr
 
 Looking for cheap flights to ${destination}? We've got you covered! Check out these airlines offering competitive fares:
 
-${airlines.map(airline => `**[Book ${airline.name} to ${destination}](https://igofares.com/airlines/${airline.slug})** - Compare prices, view schedules, and find exclusive deals on ${airline.name} flights.`).join('\n\n')}
+${airlines.map(airline => `**[Book ${airline.name} to ${destination}](https://flightticketfares.com/airlines/${airline.slug})** - Compare prices, view schedules, and find exclusive deals on ${airline.name} flights.`).join('\n\n')}
 
 💰 **Exclusive Offer**: Call **+1-844-480-0252** and mention this blog to get an additional discount on your ${destination} booking!
 
@@ -272,7 +272,7 @@ While English is often spoken in tourist areas, learning a few local phrases can
 
 ${destination} offers incredible opportunities for ${topic.toLowerCase()}. With proper planning and this comprehensive guide, you're well-equipped for an amazing adventure. 
 
-### Why Book with Igofares?
+### Why Book with Flightticketfares?
 
 ✈️ **Best Price Guarantee** - We match or beat any competitor's price  
 📞 **24/7 Customer Support** - Call **+1-844-480-0252** anytime  
@@ -281,15 +281,15 @@ ${destination} offers incredible opportunities for ${topic.toLowerCase()}. With 
 🔒 **Secure Booking** - Safe and protected transactions  
 🌍 **Multiple Airlines** - Compare ${airlineLinks} and 50+ more carriers  
 
-**Ready to book your flight to ${destination}?** Visit [igofares.com](https://igofares.com) or call **+1-844-480-0252** to speak with our travel experts and find the best deals on flights, hotels, and vacation packages!
+**Ready to book your flight to ${destination}?** Visit [flightticketfares.com](https://flightticketfares.com) or call **+1-844-480-0252** to speak with our travel experts and find the best deals on flights, hotels, and vacation packages!
 
-Browse our **[Airlines Directory](https://igofares.com/airlines)** to see all available carriers and exclusive airline deals.
+Browse our **[Airlines Directory](https://flightticketfares.com/airlines)** to see all available carriers and exclusive airline deals.
 
 Start planning your trip today and create memories that will last a lifetime!
 
 ---
 
-*For the best deals on flights to ${destination} and worldwide destinations, visit [igofares.com](https://igofares.com) or call us at +1-844-480-0252*
+*For the best deals on flights to ${destination} and worldwide destinations, visit [flightticketfares.com](https://flightticketfares.com) or call us at +1-844-480-0252*
 
 *Last updated: ${new Date().toLocaleDateString()}*
 `;
@@ -298,7 +298,7 @@ Start planning your trip today and create memories that will last a lifetime!
   generateKeywords(topic, destination, airlines) {
     const airlineNames = airlines.map(a => a.name).join(', ');
     const airlineCodes = airlines.map(a => `${a.code} flights`).join(', ');
-    return `${destination} travel, ${topic.toLowerCase()}, ${destination} guide, visit ${destination}, ${destination} tourism, travel tips, vacation planning, ${destination} attractions, Igofares, cheap flights to ${destination}, ${destination} flight deals, book flights online, best travel deals, ${airlineNames}, ${airlineCodes}`;
+    return `${destination} travel, ${topic.toLowerCase()}, ${destination} guide, visit ${destination}, ${destination} tourism, travel tips, vacation planning, ${destination} attractions, Flightticketfares, cheap flights to ${destination}, ${destination} flight deals, book flights online, best travel deals, ${airlineNames}, ${airlineCodes}`;
   }
 
   categorize(topic) {

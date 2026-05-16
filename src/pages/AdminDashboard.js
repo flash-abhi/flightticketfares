@@ -191,22 +191,22 @@ function AdminDashboard() {
 
   // Website / Site Settings State
   const [siteSettingsData, setSiteSettingsData] = useState({
-    siteName: 'Igofares',
+    siteName: 'Flightticketfares',
     tagline: 'Lock Your Fare. Unlock Your Journey.',
     logoUrl: '/logo.svg',
     faviconUrl: '/favicon.ico',
     tfn: '+1-866-699-8687',
-    email: 'info@igofares.com',
+    email: 'info@flightticketfares.com',
     workingHours: 'Mon-Sun 24/7',
     billingAddress: {
-      company: 'Igofares',
+      company: 'Flightticketfares',
       street: '447 Broadway',
       city: 'New York',
       state: 'NY',
       zip: '10013',
       country: 'USA'
     },
-    copyrightText: '© 2006-{year} Igofares. All rights reserved.',
+    copyrightText: '© 2006-{year} Flightticketfares. All rights reserved.',
     socialLinks: { facebook: '', twitter: '', instagram: '', linkedin: '' },
     colors: {
       headerBg: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
@@ -214,7 +214,7 @@ function AdminDashboard() {
       footerBg: 'linear-gradient(135deg, #2d3748 0%, #1a202c 100%)',
       footerText: '#e2e8f0'
     },
-    siteUrl: 'https://igofares.com'
+    siteUrl: 'https://flightticketfares.com'
   });
   const [settingsTab, setSettingsTab] = useState('general');
   const [logoUploading, setLogoUploading] = useState(false);
@@ -244,7 +244,7 @@ function AdminDashboard() {
       
       if (activeSeoTool === 'backlinks' && seoToolData.backlinks.total === 0) {
         try {
-          const response = await fetch(`${API_URL}/api/seo/backlinks?domain=igofares.com`, {
+          const response = await fetch(`${API_URL}/api/seo/backlinks?domain=flightticketfares.com`, {
             headers: { 'Authorization': `Bearer ${token}` }
           });
           if (response.ok) {
@@ -1150,7 +1150,7 @@ function AdminDashboard() {
       console.log('AI Blog Response:', data);
       
       if (data.success) {
-        const blogUrl = data.url || `https://igofares.com/blog/${data.post.slug}`;
+        const blogUrl = data.url || `https://flightticketfares.com/blog/${data.post.slug}`;
         alert(`✅ AI Blog Post Generated!\n\nTitle: ${data.post.title}\n\n📍 Live URL:\n${blogUrl}\n\nThe blog post has been automatically created and published.\n\nClick OK to copy the URL to clipboard.`);
         
         // Copy URL to clipboard
@@ -1200,7 +1200,7 @@ function AdminDashboard() {
       
       if (data.success) {
         const blogUrls = data.posts ? data.posts.map(post => 
-          `https://igofares.com/blog/${post.slug}`
+          `https://flightticketfares.com/blog/${post.slug}`
         ).join('\n') : '';
         
         const message = `✅ Successfully generated ${data.count} AI blog posts!\n\nAll posts have been automatically created and published.\n\n${blogUrls ? '📍 Live URLs:\n' + blogUrls : ''}`;
@@ -2491,8 +2491,8 @@ function AdminDashboard() {
                           <input
                             type="url"
                             name="siteUrl"
-                            placeholder="https://igofares.com"
-                            defaultValue="https://igofares.com"
+                            placeholder="https://flightticketfares.com"
+                            defaultValue="https://flightticketfares.com"
                             required
                           />
                         </div>
@@ -2509,7 +2509,7 @@ function AdminDashboard() {
                           <li>Create/Select a project</li>
                           <li>Enable Search Console API</li>
                           <li>Create OAuth 2.0 Client ID</li>
-                          <li>Add redirect URI: <code>https://igofares.com/api/gsc/oauth2callback</code></li>
+                          <li>Add redirect URI: <code>https://flightticketfares.com/api/gsc/oauth2callback</code></li>
                           <li>Copy Client ID and Client Secret here</li>
                         </ol>
                       </div>
@@ -3079,7 +3079,7 @@ function AdminDashboard() {
                   onClick={async () => {
                     try {
                       const token = localStorage.getItem('adminToken');
-                      const response = await fetch(`${API_URL}/api/seo/backlinks?domain=igofares.com`, {
+                      const response = await fetch(`${API_URL}/api/seo/backlinks?domain=flightticketfares.com`, {
                         headers: { 'Authorization': `Bearer ${token}` }
                       });
                       const data = await response.json();
@@ -3634,7 +3634,7 @@ function AdminDashboard() {
                   type="text"
                   value={seoData.pageTitle}
                   onChange={(e) => setSeoData({...seoData, pageTitle: e.target.value})}
-                  placeholder="Best Flight Deals | Igofares"
+                  placeholder="Best Flight Deals | Flightticketfares"
                 />
               </div>
 
@@ -3664,7 +3664,7 @@ function AdminDashboard() {
                   type="text"
                   value={seoData.ogImage}
                   onChange={(e) => setSeoData({...seoData, ogImage: e.target.value})}
-                  placeholder="https://igofares.com/og-image.jpg"
+                  placeholder="https://flightticketfares.com/og-image.jpg"
                 />
               </div>
 
@@ -3674,7 +3674,7 @@ function AdminDashboard() {
                   type="text"
                   value={seoData.canonicalUrl}
                   onChange={(e) => setSeoData({...seoData, canonicalUrl: e.target.value})}
-                  placeholder="https://igofares.com"
+                  placeholder="https://flightticketfares.com"
                 />
               </div>
 
@@ -4113,7 +4113,7 @@ function AdminDashboard() {
                   type="email"
                   value={content.contactEmail}
                   onChange={(e) => setContent({...content, contactEmail: e.target.value})}
-                  placeholder="info@igofares.com"
+                  placeholder="info@flightticketfares.com"
                 />
               </div>
 
@@ -4335,12 +4335,12 @@ function AdminDashboard() {
                           <span className="post-meta">By {post.author} • {new Date(post.createdAt).toLocaleDateString()}</span>
                           {post.slug && (
                             <div className="blog-url">
-                              <a href={`https://igofares.com/blog/${post.slug}`} target="_blank" rel="noopener noreferrer" className="url-link">
-                                📍 igofares.com/blog/{post.slug}
+                              <a href={`https://flightticketfares.com/blog/${post.slug}`} target="_blank" rel="noopener noreferrer" className="url-link">
+                                📍 flightticketfares.com/blog/{post.slug}
                               </a>
                               <button 
                                 onClick={() => {
-                                  const url = `https://igofares.com/blog/${post.slug}`;
+                                  const url = `https://flightticketfares.com/blog/${post.slug}`;
                                   navigator.clipboard.writeText(url).then(() => alert('URL copied to clipboard!'));
                                 }}
                                 className="copy-url-btn"
@@ -5320,7 +5320,7 @@ function AdminDashboard() {
                       type="text"
                       value={siteSettingsData.siteName}
                       onChange={(e) => setSiteSettingsData({...siteSettingsData, siteName: e.target.value})}
-                      placeholder="Igofares"
+                      placeholder="Flightticketfares"
                       required
                     />
                     <small>Displayed in the browser tab and across the website</small>
@@ -5341,7 +5341,7 @@ function AdminDashboard() {
                       type="url"
                       value={siteSettingsData.siteUrl}
                       onChange={(e) => setSiteSettingsData({...siteSettingsData, siteUrl: e.target.value})}
-                      placeholder="https://igofares.com"
+                      placeholder="https://flightticketfares.com"
                     />
                   </div>
                   <div className="form-group full-width">
@@ -5350,7 +5350,7 @@ function AdminDashboard() {
                       type="text"
                       value={siteSettingsData.copyrightText}
                       onChange={(e) => setSiteSettingsData({...siteSettingsData, copyrightText: e.target.value})}
-                      placeholder="© 2006-{year} Igofares. All rights reserved."
+                      placeholder="© 2006-{year} Flightticketfares. All rights reserved."
                     />
                     <small>Use {'{year}'} as a placeholder for the current year</small>
                   </div>
@@ -5390,7 +5390,7 @@ function AdminDashboard() {
                       type="email"
                       value={siteSettingsData.email}
                       onChange={(e) => setSiteSettingsData({...siteSettingsData, email: e.target.value})}
-                      placeholder="info@igofares.com"
+                      placeholder="info@flightticketfares.com"
                       required
                     />
                     <small>Customer support email shown across the website</small>
@@ -5436,7 +5436,7 @@ function AdminDashboard() {
                       type="text"
                       value={siteSettingsData.billingAddress.company}
                       onChange={(e) => setSiteSettingsData({...siteSettingsData, billingAddress: {...siteSettingsData.billingAddress, company: e.target.value}})}
-                      placeholder="Igofares"
+                      placeholder="Flightticketfares"
                       required
                     />
                   </div>

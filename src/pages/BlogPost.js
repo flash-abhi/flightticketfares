@@ -74,7 +74,7 @@ function BlogPost() {
           <h1 className="blog-title">{blog.title}</h1>
           
           <div className="blog-meta">
-            <span className="author">By {blog.author || 'Igofares'}</span>
+            <span className="author">By {blog.author || 'Flightticketfares'}</span>
             <span className="separator">•</span>
             <span className="date">{new Date(blog.date).toLocaleDateString('en-US', { 
               year: 'numeric', 

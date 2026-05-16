@@ -594,11 +594,11 @@ class PlatformIntegrations {
   async submitToDirectory(directoryUrl, businessInfo) {
     // This is a template - actual implementation depends on each directory's structure
     const defaultInfo = {
-      businessName: process.env.SITE_NAME || 'Igofares',
-      website: process.env.SITE_URL || 'https://igofares.com',
+      businessName: process.env.SITE_NAME || 'Flightticketfares',
+      website: process.env.SITE_URL || 'https://flightticketfares.com',
       description: 'Best flight deals, hotels, cruises, and vacation packages. Save up to 70% on travel.',
       category: 'Travel',
-      email: process.env.CONTACT_EMAIL || 'info@igofares.com',
+      email: process.env.CONTACT_EMAIL || 'info@flightticketfares.com',
       phone: process.env.CONTACT_PHONE || '',
       address: process.env.BUSINESS_ADDRESS || '',
       ...businessInfo

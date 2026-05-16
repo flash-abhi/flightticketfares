@@ -24,7 +24,7 @@ function Footer() {
         {/* Top Section */}
         <div className="footer-top">
           <div className="footer-column footer-about">
-            <Link to="/" className="footer-logo-link" aria-label="Igofares home">
+            <Link to="/" className="footer-logo-link" aria-label="Flightticketfares home">
               <Logo size="medium" />
             </Link>
             <p className="footer-description">
@@ -448,7 +448,7 @@ function Footer() {
         {/* disclaimer */}
         <div className='container'>
             <h3 className='dis-title'>Disclaimer*</h3>
-            <p>igofares.com is a travel booking service and a part of Igofares and not an airline. We act as an intermediary between customers and airlines, facilitating flight reservations. We are not responsible for flight cancellations, delays, or service disruptions caused by airlines. All bookings are subject to airline policies, and any refunds or changes are governed by their terms. Passengers must ensure they have valid travel documents before booking.</p>
+            <p>flightticketfares.com is a travel booking service and a part of Flightticketfares and not an airline. We act as an intermediary between customers and airlines, facilitating flight reservations. We are not responsible for flight cancellations, delays, or service disruptions caused by airlines. All bookings are subject to airline policies, and any refunds or changes are governed by their terms. Passengers must ensure they have valid travel documents before booking.</p>
         </div>
 
 
@@ -457,7 +457,7 @@ function Footer() {
           <div className="footer-bottom-content">
             <p className="copyright-legal">
               {siteSettings.copyrightText ||
-                `© 2018-${currentYear} Igofares. All rights reserved.`}{" "}
+                `© 2018-${currentYear} Flightticketfares. All rights reserved.`}{" "}
               <Link to="/privacy">Privacy Policy</Link> and agree to our{" "}
               <Link to="/terms">Terms and Conditions</Link>.
             </p>

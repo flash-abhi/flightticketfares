@@ -14,8 +14,8 @@ const axios = require('axios');
 class BacklinkAIService {
   constructor() {
     this.openaiKey = process.env.OPENAI_API_KEY;
-    this.siteUrl = process.env.SITE_URL || 'https://igofares.com';
-    this.siteName = process.env.SITE_NAME || 'Igofares';
+    this.siteUrl = process.env.SITE_URL || 'https://flightticketfares.com';
+    this.siteName = process.env.SITE_NAME || 'Flightticketfares';
     this.siteDescription = process.env.SITE_DESCRIPTION || 'Best flight deals, hotels, cruises, and vacation packages';
     
     // Backlink storage (in production, use MongoDB)

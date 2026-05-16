@@ -15,7 +15,7 @@ function Logo({ size = 'medium' }) {
     <div className={`logo-container ${sizeClasses[size]}`}>
      <img
         src={siteSettings.logoUrl || '/logo.png'}
-        alt={siteSettings.siteName || 'Igofares'}
+        alt={siteSettings.siteName || 'Flightticketfares'}
         className="logo-img"
         onError={(e) => { e.target.src = '/logo.png'; }}
       />
